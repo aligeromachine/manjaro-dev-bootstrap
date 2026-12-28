@@ -34,7 +34,7 @@ if [[ -t 1 ]]; then
   BLUE=$'\033[0;34m'; MAGENTA=$'\033[0;35m'; CYAN=$'\033[0;36m'
   NC=$'\033[0m'
 else
-  BOLD=''; DIM=''; RED=''; GREEN=''; YELLOW=''; BLUE=''; MAGENTA=''; CYAN=''; WHITE=''; NC=''
+  BOLD=''; DIM=''; RED=''; GREEN=''; YELLOW=''; BLUE=''; MAGENTA=''; CYAN=''; NC=''
 fi
 
 SYM_OK="✔"; SYM_ERR="✘"; SYM_WARN="⚠"; SYM_INFO="▸"; SYM_STEP="◆"; SYM_DONE="✦"
